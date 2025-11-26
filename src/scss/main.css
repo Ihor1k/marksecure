@@ -37,6 +37,7 @@ a {
   height: 100%;
   -o-object-fit: cover;
      object-fit: cover;
+  pointer-events: none;
 }
 
 .orange {
@@ -405,7 +406,7 @@ body.menu-open {
     top: 0;
     left: 0;
     width: 100%;
-    height: 70vh;
+    height: 620px;
     border-radius: 26px;
     border-top: 1px solid var(--neutral-devider, #313131);
     background: var(--neutral-black, #fff);
@@ -458,7 +459,6 @@ body.menu-open {
 @media screen and (max-width: 480px) {
   .popup {
     padding: 16px;
-    height: 90%;
   }
 }
 
@@ -516,6 +516,17 @@ body.menu-open {
   width: 100%;
   margin-bottom: 30px;
 }
+@media screen and (max-width: 480px) {
+  .popup-context p {
+    margin-bottom: 15px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .pop-text br {
+    display: none;
+  }
+}
 
 /* Форма */
 .popup-form {
@@ -529,6 +540,7 @@ body.menu-open {
 @media screen and (max-width: 480px) {
   .popup-form {
     width: 100%;
+    gap: 10px;
   }
 }
 
@@ -598,6 +610,11 @@ body.menu-open {
   resize: none;
   transition: all 300ms ease-in-out;
 }
+@media screen and (max-width: 480px) {
+  .popup-form textarea {
+    height: 57.2px;
+  }
+}
 
 .popup-form textarea:focus {
   color: #171717;
@@ -616,6 +633,11 @@ body.menu-open {
 /* Кнопка */
 .popup-btn {
   margin-top: 25px;
+}
+@media screen and (max-width: 480px) {
+  .popup-btn {
+    margin-top: 15px;
+  }
 }
 
 /* Закрити */
@@ -1421,6 +1443,7 @@ body.menu-open {
 
 .built {
   position: relative;
+  overflow: hidden;
 }
 
 @media screen and (max-width: 480px) {
@@ -1435,14 +1458,10 @@ body.menu-open {
 @media screen and (max-width: 480px) {
   .built-video-mobile {
     display: block;
-    right: 200px;
+    right: 100px;
     overflow: hidden;
-  }
-}
-
-@media screen and (max-width: 480px) {
-  .built-video-mobile video {
-    width: 190%;
+    height: 660px;
+    width: 110%;
   }
 }
 
@@ -1463,7 +1482,8 @@ body.menu-open {
 @media screen and (max-width: 480px) {
   .built-inner {
     box-shadow: unset;
-    padding-top: 190px;
+    padding-left: 12px;
+    padding-right: 12px;
   }
 }
 
