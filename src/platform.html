@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="./images/favicon.svg" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marksecure</title>
+    <link rel="stylesheet" href="./scss/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+  </head>
+  <body>
+    <div class="menu-overlay"></div>
+    <header class="header">
+      <div class="container">
+        <div class="header-inner">
+          <div class="header-logo">
+            <a href="/"
+              ><img
+                src="./images/header-logo.png"
+                width="138"
+                height="20"
+                alt="Logo"
+            /></a>
+          </div>
+          <div class="header-logo-mobile">
+            <a href="/"
+              ><img
+                src="./images/header-logo-mobile.png"
+                width="24"
+                height="26"
+                alt="Logo"
+            /></a>
+          </div>
+
+          <div class="burger">
+            <img src="./images/burger.svg" alt="" />
+          </div>
+
+          <div class="header-menu">
+            <div class="burger-close">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <path
+                  d="M6.4 19L5 17.6L10.6 12L5 6.4L6.4 5L12 10.6L17.6 5L19 6.4L13.4 12L19 17.6L17.6 19L12 13.4L6.4 19Z"
+                  fill="#FE170A"
+                />
+              </svg>
+            </div>
+            <a href="/index.html" class="header-link ">Home</a>
+            <a href="./platform.html" class="header-link header-link-active">Platform</a>
+            <a href="/index.html#about" class="header-link">About</a>
+            <a href="/index.html#industries" class="header-link">Industries</a>
+            <a href="/index.html#contact" class="header-link">Contact</a>
+          </div>
+
+          <!-- <div class="header-buttons mobile-visible">
+            <button class="header-button"><span>Get in Touch</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 13 13" fill="none">
+                <path d="M1 1L12 12L1 1ZM12 12V1.44V12ZM12 12H1.44H12Z" fill="white"/>
+                <path d="M1 1L12 12M12 12V1.44M12 12H1.44" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>  
+            </button>
+          </div> -->
+        </div>
+      </div>
+    </header>
+
+    <div class="popup-overlay" id="popup">
+      <div class="popup">
+        <div class="popup-block">
+          <div class="popup-inner">
+            <div class="popup-context">
+              <h3>Let’s <span class="dark">Connect</span></h3>
+              <p>
+                Whether you’re a service provider, partner, or simply want to learn more about Marksecure, we’d love to hear from you. <br> Share your details below - our team will get back to you shortly
+              </p>
+            </div>
+  
+            <form class="popup-form" id="joinForm">
+              <div class="form-field">
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name" placeholder="Add your full name" required />
+              </div>
+              <div class="form-field">
+                <label for="email">Email adress</label>
+                <input type="email" id="email" name="email" placeholder="Add your Email adress" required />
+              </div>
+              <div class="form-field">
+                <label for="company">Company/Organization (optionaly)</label>
+                 <input type="text" id="company" name="company" placeholder="Company/Organizations"/>
+              </div>
+              <div class="form-field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Your message" rows="5" required></textarea>
+              </div>
+              <div class="popup-wrapper">
+                <button type="submit" class="popup-btn hero-button"><span>Send Message</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+        
+ 
+        <span class="close-popup"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <path d="M1 13L13 1M1 1L13 13" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg></span>
+      </div>
+    </div>
+
+    <section class="hero">
+      <div class="container">
+        <div class="content">
+          <p class="hero-suptext">The Core of Digital Connectivity</p>
+          <h1 class="hero-title" style="max-width: 1129px;">A  
+             <span class="gradient">Smarter Marketplace</span> for a Connected Worlds</h1>
+          <p class="hero-text" style="max-width: 920px;">Our proprietary marketplace platform powers the listing, promotion, and delivery of third-party services across multiple industries - designed for speed, trust, and seamless user experience</p>
+          <div class="hero-buttons">
+            <a class="hero-link learn-btn"><span>Learn More</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="design">
+        <div class="container">
+            <div class="design-inner">
+                <!-- <div class="img-overlay"></div> -->
+                <img src="./images/design-img.png" width="955" height="640" alt="" class="design-img">
+                <img src="./images/Group 3.png" class="design-img-mobile" alt="">
+                <h5 class="design-title"><span>Designed</span> for Versatility and Growth </h5>
+                <p class="design-text">Marksecure’s platform is built to simplify digital collaboration. It connects service providers and users through a single, structured interface that supports a variety of sectors — from education and entertainment to real estate and digital freelance services.</p>
+
+                <p class="design-text">With a modular architecture and intuitive user flow, it provides all the tools needed for secure interaction, effective promotion, and scalable growth.</p>
+
+                <p class="design-text">The focus is not just on functionality — but on creating a smooth, modern digital environment that enhances accessibility and trust.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="choose">
+      <div class="container">
+        <div class="content">
+          <h3 class="title">Why <span class="gradient">Choose Marksecure</span> <br>
+            - Technology with Purpose</h3>
+          <p class="text">Marksecure stands out not just for its innovation, but for how it transforms complexity into opportunity. Our solutions are designed to create clarity, improve digital workflows, and deliver measurable growth for partners and users alike</p>
+        </div>
+
+        <div class="swiper choose-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="choose-card">
+                <img src="./images/slider1.svg" width="58" height="58" alt="" class="choose-img">
+                <h5 class="choose-title">Unified Experience</h5>
+                <p class="choose-text">One platform, countless possibilities — bringing together multiple industries </p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="choose-card">
+                <img src="./images/slider2.svg" width="58" height="58" alt="" class="choose-img">
+                <h5 class="choose-title">Security & Stability</h5>
+                <p class="choose-text">Built on a robust IT foundation with encryption, compliance, and performance as standard</p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="choose-card">
+                <img src="./images/slider3.svg" width="58" height="58" alt="" class="choose-img">
+                <h5 class="choose-title">Scalable by Design</h5>
+                <p class="choose-text">Adaptable to evolving market 
+                  needs, new sectors, and future integrations</p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="choose-card">
+                <img src="./images/slider4.svg" width="58" height="58" alt="" class="choose-img">
+                <h5 class="choose-title">Smart Promotion Tools</h5>
+                <p class="choose-text">Empowering providers with visibility and data-driven insights to reach the right audiences.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="choose-navigation">
+          <button class="swiper-btn prev">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="14" viewBox="0 0 20 14" fill="none">
+              <path d="M7 0L8.41 1.41L3.83 6H20V8H3.83L8.42 12.59L7 14L0 7L7 0Z" fill="url(#paint0_linear_2043_5)"/>
+              <defs>
+                <linearGradient id="paint0_linear_2043_5" x1="20" y1="7" x2="2.34181" y2="13.4306" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#00C18B"/>
+                  <stop offset="0.495192" stop-color="#008CFF"/>
+                  <stop offset="1" stop-color="#4500FD"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            prev
+          </button>
+
+          <button class="swiper-btn next"> next
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="14" viewBox="0 0 20 14" fill="none">
+              <path d="M13 0L11.59 1.41L16.17 6H0V8H16.17L11.58 12.59L13 14L20 7L13 0Z" fill="url(#paint0_linear_2043_10)"/>
+              <defs>
+                <linearGradient id="paint0_linear_2043_10" x1="4.0089e-07" y1="7" x2="17.6582" y2="13.4306" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#00C18B"/>
+                  <stop offset="0.495192" stop-color="#008CFF"/>
+                  <stop offset="1" stop-color="#4500FD"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="vision">
+      <div class="container">
+        <div class="vision-inner">
+          <img class="vision-img" src="./images/vision.png" width="" alt="">
+          <img src="./images/vision-mobile.png" class="vision-mobile" alt="">
+          <h3 class="vision-title">The Vision Behind the Platform</h3>
+          <p class="vision-text">The Marksecure platform reflects the company’s long-term goal: to create a digital ecosystem that merges innovation, reliability, and global reach. 
+          </p>
+          <p class="vision-text">Whether you’re a provider looking to showcase your services or a user seeking trusted solutions, our platform makes digital interaction effortless, transparent, and future-ready.</p>
+        </div>
+      </div>
+    </section>
+    
+    <section class="built">
+      <div class="video built-video-mobile" style="border-radius: 16px;">
+        <video autoplay muted loop playsinline preload="auto">
+          <source src="./videos/built-video-less.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="container">
+        <div class="built-inner built-platform-inner">
+          <div class="video built-video" style="border-radius: 16px;">
+            <video autoplay muted loop playsinline preload="auto">
+              <source src="./videos/built-video-less.mp4" type="video/mp4">
+            </video>
+          </div>
+
+          <div class="built-content">
+            <h4 class="built-title built-platform-title">Ready to <span class="gradient">experience the future</span> of service delivery?</h4>
+            <p class="built-text" style="font-size: 20px;">Join our growing network and discover how Marksecure’s platform redefines online engagement</p>
+            <button class="built-btn hero-link"><span>Get in touch</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-row">
+          <img src="./images/footer-logo.png" width="313" height="45" alt="" class="footer-logo">
+          <div class="footer-menu">
+            <a href="./index.html" class="footer-link footer-link-active">Home</a>
+            <a href="./platform.html" class="footer-link">Platform</a>
+            <a href="/index.html#about" class="footer-link">About</a>
+            <a href="/index.html#industries" class="footer-link">Industries</a>
+            <a href="/index.html#contact" class="footer-link">Contact</a>
+          </div>
+        </div>
+        <div class="footer-row">
+          <div class="footer-content">
+            <p class="footer-adress-suptext">Adress:</p>
+            <p class="footer-adress">Spyrou Kyprianou 120, 3rd Floor, Mesa Geitonia, 4004 Limassol, Cyprus</p>
+          </div>
+          <div class="footer-content">
+            <p class="footer-adress-suptext">Email:</p>
+            <p class="footer-email">info@marksecure.net</p>
+          </div>
+        </div>
+        <div class="footer-row">
+          <p class="copyright">© 2025 Marksecure Limited.</p>
+          <a href="./politic.html" class="privacy">Privacy Policy. All rights reserved.</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+    <script src="https://unpkg.com/swiper@11/swiper-bundle.min.js"></script>
+  </body>
+</html>

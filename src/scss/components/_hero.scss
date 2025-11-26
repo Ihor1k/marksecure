@@ -1,0 +1,164 @@
+.hero {
+    margin-top: 100px;
+}
+
+.hero-suptext {
+    color: var(--neutral-900, #171717);
+    text-align: center;
+    font-family: Poppins;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 90%; /* 21.6px */
+    @media screen and (max-width: 480px) {
+        font-size: 14px;   
+    }
+}
+
+.hero-title {
+    color: var(--neutral-900, #171717);
+    text-align: center;
+    font-family: Poppins;
+    font-size: 90px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 100%; /* 90px */
+    letter-spacing: -1.8px;
+    max-width: 960px;
+    width: 100%;
+    @media screen and (max-width: 480px) {
+        font-size: 34px;   
+    }
+}
+
+.hero-text {
+    color: var(--neutral-900, #171717);
+    text-align: center;
+    font-family: Manrope;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%; /* 28px */
+    max-width: 960px;
+    margin: 24px 0;
+    @media screen and (max-width: 480px) {
+        font-size: 16px;   
+    }
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 11px;
+    @media screen and (max-width: 480px) {
+        flex-direction: column;
+        width: 100%;
+        align-items: center;   
+    }
+}
+
+.hero-link {
+    position: relative;
+    display: inline-block;
+    padding: 18px 24px;
+    border: 1px solid transparent;
+    border-radius: 100px;
+    color: #FFF;
+    font-family: Manrope;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+    text-transform: uppercase;
+    overflow: hidden;
+    transition: all 400ms ease-in-out;
+    cursor: pointer;
+    @media screen and (max-width: 480px) {
+        width: 100%;
+        text-align: center;   
+    }
+}
+
+/* фоновий шар */
+.hero-link::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: linear-gradient(93deg, #11EBA2 0.2%, #2A9CF8 49.72%, #5519F5 100.2%);
+    transition: opacity 400ms ease-in-out;
+    z-index: 0;
+}
+
+.hero-link span {
+    position: relative;
+    z-index: 1;
+    transition: all 600ms ease-in-out;
+}
+
+.hero-link:hover span {
+    background: linear-gradient(90deg, #00C18B 0%, #008CFF 49.52%, #4500FD 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-link:hover::before {
+    opacity: 0; 
+}
+
+.hero-link:hover {
+    border: 1px solid #00C18B;
+    background: #F4F4F4;
+}
+
+.hero-button {
+    position: relative;
+    display: inline-block;
+    border-radius: 100px;
+    // background: #000;
+    padding: 18px 24px;
+    border: 1px solid #000;
+    color: var(--neutral-500, #FFF);
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 20px; /* 125% */
+    text-transform: uppercase;
+    transition: all 400ms linear;
+    cursor: pointer;
+    @media screen and (max-width: 480px) {
+        width: 100%;
+        text-align: center;   
+    }
+}
+
+.hero-button::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: #000;
+    transition: opacity 300ms ease-in-out;
+    z-index: 0;
+}
+
+.hero-button span {
+    position: relative;
+    z-index: 1;
+    transition: all 400ms ease-in-out;
+}
+
+.hero-button:hover span {
+    background: linear-gradient(90deg, #00C18B 0%, #008CFF 49.52%, #4500FD 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-button:hover::before {
+    opacity: 0; 
+}
+
+.hero-button:hover {
+    border: 1px solid #00C18B;
+}

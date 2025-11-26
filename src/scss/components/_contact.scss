@@ -1,0 +1,12 @@
+.contact {
+    margin-top: 150px;
+    @media screen and (max-width: 480px) {
+        margin-top: 180px;   
+    }
+}
+
+.contact-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
